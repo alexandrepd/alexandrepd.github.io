@@ -4,10 +4,13 @@ Personal portfolio for a Senior Software Engineer based in Portugal, with a term
 
 Live: https://alexandrepd.github.io/
 
+[![Preview of the terminal-inspired portfolio](./preview.png)](https://alexandrepd.github.io/)
+
 ## Structure
 
 - `index.html`: HTML, CSS and JavaScript in one file.
 - `README.md`: project documentation.
+- `preview.png`: screenshot of the portfolio.
 
 No framework, package installation or build step is required. Google Fonts supplies JetBrains Mono and VT323; system monospace fonts are the fallback.
 
